@@ -1,7 +1,100 @@
 {
-  "versionCode": 1,
-  "versionName": "1.0",
-  "apkUrl": "https://github.com/123ihuman/omtube-updates/releases/download/v1.0/app-debug.apk",
-  "changelog": "",
-  "forceUpdate": false
+    "ambedkar_tube": {
+        "versionCode": 1,
+        "versionName": "1.0.0",
+        "apkUrl": "https://github.com/123ihuman/omtube-updates/releases/download/v1.0/ambedkar_tube.apk",
+        "changelog": "Initial Release",
+        "forceUpdate": false
+    },
+    "baal_tube": {
+        "versionCode": 1,
+        "versionName": "1.0.0",
+        "apkUrl": "https://github.com/123ihuman/omtube-updates/releases/download/v1.0/baal_tube.apk",
+        "changelog": "Initial Release",
+        "forceUpdate": false
+    },
+    "bhojpuri_tube": {
+        "versionCode": 1,
+        "versionName": "1.0.0",
+        "apkUrl": "https://github.com/123ihuman/omtube-updates/releases/download/v1.0/bhojpuri_tube.apk",
+        "changelog": "Initial Release",
+        "forceUpdate": false
+    },
+    "boudh_tube": {
+        "versionCode": 1,
+        "versionName": "1.0.0",
+        "apkUrl": "https://github.com/123ihuman/omtube-updates/releases/download/v1.0/boudh_tube.apk",
+        "changelog": "Initial Release",
+        "forceUpdate": false
+    },
+    "crictube": {
+        "versionCode": 1,
+        "versionName": "1.0.0",
+        "apkUrl": "https://github.com/123ihuman/omtube-updates/releases/download/v1.0/crictube.apk",
+        "changelog": "Initial Release",
+        "forceUpdate": false
+    },
+    "eng_tube": {
+        "versionCode": 1,
+        "versionName": "1.0.0",
+        "apkUrl": "https://github.com/123ihuman/omtube-updates/releases/download/v1.0/eng_tube.apk",
+        "changelog": "Initial Release",
+        "forceUpdate": false
+    },
+    "film_tube": {
+        "versionCode": 1,
+        "versionName": "1.0.0",
+        "apkUrl": "https://github.com/123ihuman/omtube-updates/releases/download/v1.0/film_tube.apk",
+        "changelog": "Initial Release",
+        "forceUpdate": false
+    },
+    "islam_tube": {
+        "versionCode": 1,
+        "versionName": "1.0.0",
+        "apkUrl": "https://github.com/123ihuman/omtube-updates/releases/download/v1.0/islam_tube.apk",
+        "changelog": "Initial Release",
+        "forceUpdate": false
+    },
+    "nature_tube": {
+        "versionCode": 1,
+        "versionName": "1.0.0",
+        "apkUrl": "https://github.com/123ihuman/omtube-updates/releases/download/v1.0/nature_tube.apk",
+        "changelog": "Initial Release",
+        "forceUpdate": false
+    },
+    "neta_tube": {
+        "versionCode": 1,
+        "versionName": "1.0.0",
+        "apkUrl": "https://github.com/123ihuman/omtube-updates/releases/download/v1.0/neta_tube.apk",
+        "changelog": "Initial Release",
+        "forceUpdate": false
+    },
+    "omtube": {
+        "versionCode": 1,
+        "versionName": "1.0.0",
+        "apkUrl": "https://github.com/123ihuman/omtube-updates/releases/download/v1.0/omtube.apk",
+        "changelog": "Initial Release",
+        "forceUpdate": false
+    },
+    "study_tube": {
+        "versionCode": 1,
+        "versionName": "1.0.0",
+        "apkUrl": "https://github.com/123ihuman/omtube-updates/releases/download/v1.0/study_tube.apk",
+        "changelog": "Initial Release",
+        "forceUpdate": false
+    },
+    "serial_tube": {
+        "versionCode": 1,
+        "versionName": "1.0.0",
+        "apkUrl": "https://github.com/123ihuman/omtube-updates/releases/download/v1.0/serial_tube.apk",
+        "changelog": "Initial Release",
+        "forceUpdate": false
+    },
+    "youtube_pro": {
+        "versionCode": 1,
+        "versionName": "1.0.0",
+        "apkUrl": "https://github.com/123ihuman/omtube-updates/releases/download/v1.0/youtube_pro.apk",
+        "changelog": "Initial Release",
+        "forceUpdate": false
+    }
 }
